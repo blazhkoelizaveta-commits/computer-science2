@@ -1,0 +1,311 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Roboto', sans-serif;
+}
+
+html, body {
+  height: 100%;
+  scroll-behavior: smooth;
+}
+
+body {
+  color: #d4d6f3;
+  overflow-y: scroll;
+  scroll-snap-type: y mandatory;
+}
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: #1e4e8c;
+  padding: 20px 0;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+}
+
+nav a {
+  color: rgba(255, 255, 255, 0.774);
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: 700;
+  padding: 8px 14px;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  background: rgba(255, 255, 255, 0.589);
+}
+
+section {
+  height: 100vh; /* весь екран */
+  scroll-snap-align: start;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  position: relative;
+}
+
+section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  z-index: 0;
+}
+
+section > * {
+  position: relative;
+  z-index: 1;
+}
+#demo .container {
+  text-align: center; /* по горизонталі */
+  padding: 0 20px; /* невеликий відступ з боків */
+}
+#demo .container p {
+  max-width: 700px;      /* обмежує ширину тексту */
+  margin: 20px auto;     /* центрування і відступи зверху/знизу */
+  font-size: 18px;        /* трохи більший для читабельності */
+  line-height: 1.7;       /* міжрядковий інтервал */
+  color: #7c9fe9;        /* світліший відтінок синього */
+}
+
+#demo .container h2 {
+  font-size: 48px;       /* трохи більший заголовок */
+  font-weight: 900;
+  color: #b4c6f3;        /* світліший заголовок */
+  margin-bottom: 20px;   /* збільшений відступ під заголовком */
+}
+
+/* ===== Вирівнювання тексту на першому слайді ===== */
+#hero .container {
+  text-align: center; /* по горизонталі */
+  padding: 0 20px; /* невеликий відступ з боків */
+}
+#hero .container p {
+  max-width: 700px;      /* обмежує ширину тексту */
+  margin: 20px auto;     /* центрування і відступи зверху/знизу */
+  font-size: 18px;        /* трохи більший для читабельності */
+  line-height: 1.7;       /* міжрядковий інтервал */
+  color: #c1d0f0;        /* світліший відтінок синього */
+}
+
+#hero .container h2 {
+  font-size: 48px;       /* трохи більший заголовок */
+  font-weight: 900;
+  color: #e0e9ff;        /* світліший заголовок */
+  margin-bottom: 20px;   /* збільшений відступ під заголовком */
+}
+
+#hero .cta {
+  display: inline-block;
+  background: linear-gradient(135deg, #ff7e5f, #feb47b); /* градієнт */
+  color: #fff;
+  font-weight: 700;
+  font-size: 20px;
+  padding: 16px 36px;   /* більш солідна кнопка */
+  border-radius: 12px;
+  text-decoration: none;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+  transition: all 0.3s ease;
+  margin-top: 25px;
+}
+
+#hero .cta:hover {
+  background: linear-gradient(135deg, #feb47b, #ff7e5f); /* обертаємо градієнт */
+  box-shadow: 0 12px 28px rgba(0,0,0,0.35);
+  transform: translateY(-3px) scale(1.05);
+}
+
+#learning-ai  .cta {
+  display: inline-block;
+  background: linear-gradient(135deg, #ff7e5f, #feb47b); /* градієнт */
+  color: #fff;
+  font-weight: 700;
+  font-size: 20px;
+  padding: 16px 36px;   /* більш солідна кнопка */
+  border-radius: 12px;
+  text-decoration: none;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+  transition: all 0.3s ease;
+  margin-top: 25px;
+}
+#demo .cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); /* менші картки */
+  gap: 30px; /* відстань між картками */
+  max-width: 900px;
+  width: 100%;
+  margin: 30px auto 0;
+}
+
+#demo .card {
+  background: white;
+  border-radius: 14px;
+  padding: 16px; /* зменшений внутрішній відступ */
+  text-decoration: none;
+  color: #1e1e1e; /* темний текст */
+  box-shadow: 0 6px 16px rgba(0,0,0,0.12);
+  transition: all 0.3s ease;
+}
+
+#demo .card h3 {
+  font-size: 18px; /* трохи менше заголовок */
+  font-weight: 800;
+  color: #123e79; /* синій заголовок */
+  margin-bottom: 8px;
+}
+
+#demo .card p {
+  font-size: 14px;
+  color: #1e1e1e; /* темний і чіткий текст */
+}
+
+#demo .card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 28px rgba(0,0,0,0.2);
+}
+
+#learning-ai  .cta:hover {
+  background: linear-gradient(135deg, #feb47b, #ff7e5f); /* обертаємо градієнт */
+  box-shadow: 0 12px 28px rgba(0,0,0,0.35);
+  transform: translateY(-3px) scale(1.05);
+}
+
+/* ===== Заголовки ===== */
+section h2 {
+  font-size: 40px;
+  font-weight: 900;
+  color: #96b1d3;
+  margin-bottom: 15px;
+}
+
+.section-desc {
+  font-size: 18px;
+  color: #bcb0ee;
+  max-width: 800px;
+  margin-bottom: 50px;
+}
+/* Стилізація футера (Контакти) */
+.site-footer {
+    background-color: #1a1a1a; /* Темний солідний фон */
+    color: #ffffff;            /* Білий колір тексту */
+    padding: 60px 0;           /* Більше відступів зверху і знизу */
+    text-align: center;
+    border-top: 2px solid #3a6ea5; /* Синя лінія зверху для акценту */
+}
+
+#contact h2 {
+    color: #ffffff;            /* Яскравий колір заголовку */
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+#contact p {
+    color: #b4c6f3;            /* Світло-блакитний текст підпису */
+    font-size: 16px;
+    opacity: 0.9;
+}
+
+/* Прибираємо ефект blur, який заважає читанню у футері */
+#contact::before {
+    background: rgba(0, 0, 0, 0.8); /* Робимо фон темнішим */
+    backdrop-filter: none;          /* Вимикаємо розмиття, якщо воно заважає */
+}
+#demo .cards {
+  display: grid;
+  /* minmax(200px, 1fr) дозволить карткам перестрибувати на новий рядок, якщо їм мало місця */
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); 
+  gap: 20px; 
+  max-width: 1100px; /* Трохи розширив контейнер для 4-х карток */
+  width: 100%;
+  margin: 30px auto 0;
+}
+
+/* Окремий стиль для картки ChatGPT, щоб виділити її (опціонально) */
+.chatgpt-card {
+  border: 2px solid #74aa9c; /* Фірмовий колір OpenAI */
+}
+
+.chatgpt-card h3 {
+  color: #10a37f !important; /* Зелений колір заголовка для ChatGPT */
+}
+
+/* ===== Cards ===== */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 45px;
+  max-width: 1000px;
+  width: 100%;
+  padding: 0 20px;
+  margin-top: 30px;
+}
+
+.card {
+  background: white;
+  border-radius: 14px;
+  padding: 22px;
+  text-decoration: none;
+  color: #333;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.12);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 28px rgba(0,0,0,0.2);
+}
+
+.card h3 {
+  font-size: 20px;
+  font-weight: 800;
+  color: #123e79;
+  margin-bottom: 10px;
+}
+
+.card p {
+  font-size: 14px;
+}
+
+/* ===== ФОНИ ДЛЯ КОЖНОГО СЛАЙДУ ===== */
+#hero {
+  background: url("https://i.pinimg.com/736x/ec/28/73/ec2873a4a148fbde9d4531599ee63889.jpg")
+    no-repeat center / cover;
+}
+
+#ai {
+  background: url("https://i.pinimg.com/1200x/79/67/4e/79674e3309b594e107ed6593185062a2.jpg")
+    no-repeat center / cover;
+}
+
+#cs {
+  background: url("https://i.pinimg.com/736x/ec/65/8d/ec658d0c156249a133072c4770e7c6c5.jpg")
+    no-repeat center / cover;
+}
+
+#learning-ai {
+  background: url("https://i.pinimg.com/1200x/2e/d8/f8/2ed8f840e4aa1800a5f5df2e9a652fde.jpg")
+    no-repeat center / cover;
+}
+
+#demo {
+  background: url("https://i.pinimg.com/736x/07/50/8f/07508f256036c671ac47f5309d89235a.jpg")
+    no-repeat center / cover;
+}
